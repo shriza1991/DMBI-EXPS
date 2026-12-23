@@ -1,0 +1,8 @@
+# Experiment 2 documentation
+
+Original uploaded report: DMBI Exp2 02 11.docx.
+
+The source report was provided in chat, but its original binary document has not been uploaded to this GitHub folder.
+
+## Aim
+Data Preprocessing using Python
